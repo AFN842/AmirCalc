@@ -1,0 +1,11 @@
+.expression {
+    color: #858995;
+    font-size: 17px;
+    min-height: 25px;
+}
+.result {
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+    overflow: hidden;
+}

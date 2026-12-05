@@ -1,0 +1,38 @@
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+} 
+/*  */
+button {
+    height: 62px;
+    border: none;
+    border-radius: 15px;
+    background: #30323a;
+    color: white;
+    font-size: 21px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.15s;
+}
+button:hover {
+    background: #41444f;
+}
+button:active {
+    transform: scale(0.94);
+}
+button:nth-child(-n+3) {
+    background: #4778ed;
+    color: white;
+}
+button:nth-child(4n) {
+    background: #343e5a;
+    color: #8eafff;
+}
+button:last-child {
+    background: #4778ed;
+    color: white;
+}
+button:last-child:hover {
+    background: #6490ff;
+}
